@@ -421,7 +421,7 @@ export class UserModule {
 
 
 ## Notice
- `2.0.0` release inspired by [nestjs-eventstore](https://github.com/daypaio/nestjs-eventstore)
+ Since `2.0.0`, the event store classes, brokers and subscription types include code adapted from [nestjs-eventstore](https://github.com/daypaio/nestjs-eventstore) by daypaio GmbH; you can read its notice in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## License
 
